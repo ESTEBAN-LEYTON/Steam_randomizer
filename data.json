@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:42:16+00:00",
+ "generated_at": "2026-12-14T00:16:43+00:00",
  "games": [
   {
    "appid": 251570,
@@ -2264,8 +2264,8 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 2293,
-   "ach_done": 21,
+   "playtime_min": 2448,
+   "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/c026e6bc7a2b294311fef63ce6df97fd9ddb2ed0/library_600x900_spanish_2x.jpg?t=1764296831",
@@ -3104,7 +3104,7 @@
   {
    "appid": 1446780,
    "name": "MONSTER HUNTER RISE",
-   "playtime_min": 23308,
+   "playtime_min": 23523,
    "ach_done": 84,
    "ach_total": 100,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
@@ -5554,7 +5554,7 @@
   {
    "appid": 1016790,
    "name": "West of Dead",
-   "playtime_min": 872,
+   "playtime_min": 882,
    "ach_done": 19,
    "ach_total": 24,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/capsule_231x87.jpg?t=1759231379",
