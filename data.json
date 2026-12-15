@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:16:43+00:00",
+ "generated_at": "2026-12-15T05:48:33+00:00",
  "games": [
   {
    "appid": 251570,
@@ -1037,8 +1037,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 300,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/82a1a92836c83b32f83ceb8bff5f9133efb98442/capsule_231x87.jpg?t=1794920587",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/a2ce72a3dbecf702c584b0eac8037f4580e839b6/library_600x900_2x.jpg?t=1794920587",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/82a1a92836c83b32f83ceb8bff5f9133efb98442/capsule_231x87.jpg?t=1797256349",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/a2ce72a3dbecf702c584b0eac8037f4580e839b6/library_600x900_2x.jpg?t=1797256349",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2321470/21c0012fc6c4419bad40b03ce6db571d2390642b.jpg"
   },
   {
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 2448,
+   "playtime_min": 2482,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -3117,8 +3117,8 @@
    "playtime_min": 19262,
    "ach_done": 50,
    "ach_total": 50,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796956307",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1796956307",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1797310963",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900_2x.jpg?t=1797310963",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2246340/23474d61e4506351f9b26f230fd417d017cf2806.jpg"
   },
   {
@@ -3237,8 +3237,8 @@
    "playtime_min": 2771,
    "ach_done": 39,
    "ach_total": 39,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774171/capsule_231x87.jpg?t=1794965579",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774171/library_600x900_2x.jpg?t=1794965579",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774171/capsule_231x87.jpg?t=1797229345",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774171/library_600x900_2x.jpg?t=1797229345",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/774171/116c4098769bb51aed2d654f2943771b68c29afa.jpg"
   },
   {
@@ -3587,8 +3587,8 @@
    "playtime_min": 2092,
    "ach_done": 24,
    "ach_total": 64,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/1844964d7a353e50eb3cc979ea922729d8c1b0ad/capsule_231x87.jpg?t=1792684718",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900_2x.jpg?t=1792684718",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/1844964d7a353e50eb3cc979ea922729d8c1b0ad/capsule_231x87.jpg?t=1797261619",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900_2x.jpg?t=1797261619",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3527290/b3a992fd5991bd2f4c956d58e062b0ce2988d6cd.jpg"
   },
   {
@@ -3944,10 +3944,10 @@
   {
    "appid": 2138720,
    "name": "REMATCH",
-   "playtime_min": 9213,
+   "playtime_min": 9254,
    "ach_done": 37,
    "ach_total": 37,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/19d9e57063b72d74904ad12be1bf1911a22c480c/capsule_231x87_alt_assets_2.jpg?t=1796807011",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/99d71852c4c1133b8483eb26d0632aa574c5ca82/capsule_231x87.jpg?t=1796807011",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/8b7242af986f74ee9ad10bbf8efdcf9ec8d932ca/library_capsule_2x.jpg?t=1796807011",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2138720/fe863eabc2365b3a7bce66297d95f843867cc483.jpg"
   },
@@ -4117,8 +4117,8 @@
    "playtime_min": 56075,
    "ach_done": 88,
    "ach_total": 88,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/cb96e5338e74348cfc4640bc56f7bce313fcf7c3/capsule_231x87_alt_assets_17.jpg?t=1791210513",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/161e2a08ff71138d985e006df616970f670f2732/library_capsule_2x.jpg?t=1791210513",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/11bad46f52b2036e22dce28f036ff02e1979dbaa/capsule_231x87_alt_assets_18.jpg?t=1797267586",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3793bfd47f98dfe1c0b79c596c4d697086bf905e/library_capsule_2x.jpg?t=1797267586",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/252950/9ad6dd3d173523354385955b5fb2af87639c4163.jpg"
   },
   {
@@ -4297,8 +4297,8 @@
    "playtime_min": 14,
    "ach_done": 5,
    "ach_total": 48,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496000/4cc4872aa106c969ec7fece0e5db7c0859b53451/capsule_231x87.jpg?t=1796747814",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496000/856c70845c372a54ac128d24f94eead9291b2c36/library_600x900_2x.jpg?t=1796747814",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496000/4cc4872aa106c969ec7fece0e5db7c0859b53451/capsule_231x87.jpg?t=1797256583",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3496000/856c70845c372a54ac128d24f94eead9291b2c36/library_600x900_2x.jpg?t=1797256583",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3496000/f864d131e5fea0928c8d9ecf568ed33aa12c18ad.jpg"
   },
   {
@@ -4677,8 +4677,8 @@
    "playtime_min": 111,
    "ach_done": 1,
    "ach_total": 17,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/capsule_231x87.jpg?t=1777456112",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_2x.jpg?t=1777456112",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/capsule_231x87.jpg?t=1797241335",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_2x.jpg?t=1797241335",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/264710/8a14ceef6e230330a916d7a6324b8c52d464d569.jpg"
   },
   {
@@ -4727,9 +4727,9 @@
    "playtime_min": 311,
    "ach_done": 2,
    "ach_total": 26,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/capsule_231x87.jpg?t=1772387518",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/library_600x900_2x.jpg?t=1772387518",
-   "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/286160/19f5b90e3c7084758f885ded843631b13929fa26.jpg"
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9440aa739a2a10af88545750d10923f50ae34b22/capsule_231x87.jpg?t=1797292067",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/49829f12707c94a3f64e38b083ac59e0dd3ff5ed/library_capsule_2x.jpg?t=1797292067",
+   "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/286160/c292fee0c250382933ab61fcfe6255741120f45f.jpg"
   },
   {
    "appid": 429660,
@@ -5577,8 +5577,8 @@
    "playtime_min": 934,
    "ach_done": 31,
    "ach_total": 31,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/35179c5e33336a0aa54790f21d6350b67e918688/capsule_231x87.jpg?t=1795904748",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/33c17866472c403ccbde636fdf8d60d7c1c6745b/library_600x900_2x.jpg?t=1795904748",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/2f3a80ad663caf93cc4a6116c7edc1e8346e687b/capsule_231x87_alt_assets_2.jpg?t=1797236313",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/33c17866472c403ccbde636fdf8d60d7c1c6745b/library_600x900_2x.jpg?t=1797236313",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/619150/f2019d200f83652bd900d0227a12cf3bf486e4e7.jpg"
   },
   {
@@ -5727,8 +5727,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 63,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/capsule_231x87.jpg?t=1796899656",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/library_600x900_2x.jpg?t=1796899656",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/capsule_231x87.jpg?t=1797249590",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/library_600x900_2x.jpg?t=1797249590",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1235140/2dd517dc392377291d18d89722d26f737795829d.jpg"
   },
   {
