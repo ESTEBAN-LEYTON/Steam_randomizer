@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:59:06+00:00",
+ "generated_at": "2026-12-16T19:13:29+00:00",
  "games": [
   {
    "appid": 251570,
@@ -287,8 +287,8 @@
    "playtime_min": 3721,
    "ach_done": 56,
    "ach_total": 56,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/e6322c0930655c479429223f28869058456345cc/capsule_231x87.jpg?t=1796940557",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/74d9d4e449b2f9b44b4c19ad6fdb16fcf4c97076/library_capsule_2x.jpg?t=1796940557",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/7d4b9d3d63fba4a91535a30dc636e98ba81b7f28/capsule_231x87_alt_assets_0.jpg?t=1797445319",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/87434dc8e6cd69748f339bf8104f24f2e0b79397/library_capsule_2x.jpg?t=1797445319",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/361420/18ef632a152a69a8fb4f62c074cd50aa15d3bf33.jpg"
   },
   {
@@ -667,8 +667,8 @@
    "playtime_min": 494,
    "ach_done": 5,
    "ach_total": 16,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/e11d085911d98518e797f480407006be8d890f33/library_capsule_2x.jpg?t=1793107565",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/5006bc81ee38d9b1c076ef63d0e11c899763ccd6/capsule_231x87_alt_assets_2.jpg?t=1797415966",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/e11d085911d98518e797f480407006be8d890f33/library_capsule_2x.jpg?t=1797415966",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2567870/231b8f624ff26721431fe5749fa5ab5bccd75ff4.jpg"
   },
   {
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 2512,
+   "playtime_min": 2539,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -3817,8 +3817,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 57,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/capsule_231x87.jpg?t=1793210474",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/library_600x900_2x.jpg?t=1793210474",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/capsule_231x87.jpg?t=1797448348",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/library_600x900_2x.jpg?t=1797448348",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/607080/ac07e34abbee5e3bc4a3b50877effe61ee76b0d9.jpg"
   },
   {
@@ -4114,7 +4114,7 @@
   {
    "appid": 252950,
    "name": "Rocket League",
-   "playtime_min": 56225,
+   "playtime_min": 56937,
    "ach_done": 88,
    "ach_total": 88,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/11bad46f52b2036e22dce28f036ff02e1979dbaa/capsule_231x87_alt_assets_18.jpg?t=1797267586",
