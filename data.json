@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:47:02+00:00",
+ "generated_at": "2026-12-20T14:56:36+00:00",
  "games": [
   {
    "appid": 251570,
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 2539,
+   "playtime_min": 2954,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -4376,7 +4376,7 @@
    "name": "Sledders",
    "playtime_min": 0,
    "ach_done": 0,
-   "ach_total": 26,
+   "ach_total": 32,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/d29916c611f3815e93e9dbcf248fc14b42f9b50d/capsule_231x87.jpg?t=1796033628",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/1997ba64309fcd8f2cd73c74e43a8e38422777d6/library_capsule_2x.jpg?t=1796033628",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2486740/2f1f6148911708887958b4a34b6fe8d74664b839.jpg"
