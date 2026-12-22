@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:20:33+00:00",
+ "generated_at": "2026-12-22T16:17:50+00:00",
  "games": [
   {
    "appid": 251570,
@@ -34,7 +34,7 @@
   {
    "appid": 1904480,
    "name": "Absolum",
-   "playtime_min": 843,
+   "playtime_min": 850,
    "ach_done": 27,
    "ach_total": 37,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904480/8d12dc39e315778caba4da711250e7618b6c9cf3/capsule_231x87.jpg?t=1790865610",
@@ -224,8 +224,8 @@
   {
    "appid": 2780710,
    "name": "Asgard's Fall — Viking Survivors",
-   "playtime_min": 60,
-   "ach_done": 14,
+   "playtime_min": 75,
+   "ach_done": 16,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/31b79ca9eb0330963e685ca9b129c4b6d95adeb7/library_capsule_2x.jpg?t=1792679720",
@@ -484,8 +484,8 @@
   {
    "appid": 960090,
    "name": "Bloons TD 6",
-   "playtime_min": 0,
-   "ach_done": 0,
+   "playtime_min": 22,
+   "ach_done": 3,
    "ach_total": 156,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_231x87.jpg?t=1782123772",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/library_600x900_2x.jpg?t=1782123772",
@@ -787,8 +787,8 @@
    "playtime_min": 314,
    "ach_done": 2,
    "ach_total": 59,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_231x87.jpg?t=1796725517",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/8166800c6b6950289d8d1657586ff143305a9bda/library_capsule_2x.jpg?t=1796725517",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_231x87.jpg?t=1797928645",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/8166800c6b6950289d8d1657586ff143305a9bda/library_capsule_2x.jpg?t=1797928645",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1621690/53517a1b2eb22e22ac4a1f71c814209f1b84c063.jpg"
   },
   {
@@ -977,8 +977,8 @@
    "playtime_min": 1039,
    "ach_done": 14,
    "ach_total": 318,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1796752952",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/90963ea60f082cdd919c1091196caf1e8e1877f5/library_capsule_2x.jpg?t=1796752952",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1797955144",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/90963ea60f082cdd919c1091196caf1e8e1877f5/library_capsule_2x.jpg?t=1797955144",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/381210/aa152097a700fd6f4707397ce41794ea30874790.jpg"
   },
   {
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 3016,
+   "playtime_min": 3046,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -2417,8 +2417,8 @@
    "playtime_min": 54,
    "ach_done": 2,
    "ach_total": 10,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/capsule_231x87.jpg?t=1797457156",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/library_600x900_2x.jpg?t=1797457156",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/capsule_231x87.jpg?t=1797889593",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/library_600x900_2x.jpg?t=1797889593",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/341800/932d3af4bd34d38ac47cf47dd0ea1ed624d242e4.jpg"
   },
   {
@@ -3097,8 +3097,8 @@
    "playtime_min": 1031,
    "ach_done": 17,
    "ach_total": 17,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/4f4fafa3c6e136a8fbeaaf9eca0892431e0144a6/capsule_231x87.jpg?t=1776160833",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/90d34a5996d0982151419e206ce6525e06599b73/library_capsule_2x.jpg?t=1776160833",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/4f4fafa3c6e136a8fbeaaf9eca0892431e0144a6/capsule_231x87.jpg?t=1797883601",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/90d34a5996d0982151419e206ce6525e06599b73/library_capsule_2x.jpg?t=1797883601",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3288270/bcb1ed790b5a871b28e24d3216a1b2c87b522582.jpg"
   },
   {
@@ -3324,7 +3324,7 @@
   {
    "appid": 1809540,
    "name": "Nine Sols",
-   "playtime_min": 0,
+   "playtime_min": 26,
    "ach_done": 0,
    "ach_total": 35,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg?t=1782464830",
@@ -3627,8 +3627,8 @@
    "playtime_min": 1941,
    "ach_done": 6,
    "ach_total": 54,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/dfe7779943983fee5396b02bae457295668f44ff/capsule_231x87_alt_assets_15.jpg?t=1796737201",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/5bf30e86d2999864ddccbec94177a0d1a03a643c/library_capsule_2x.jpg?t=1796737201",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/4814771240d5cf6b531ba43a0c40baa590f03f92/capsule_231x87_alt_assets_16.jpg?t=1797955639",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/496964d8e567331e777061cf0f12d084ee7bdd09/library_capsule_2x.jpg?t=1797955639",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/739630/125673b382059f666ec81477173380a76e1df0be.jpg"
   },
   {
@@ -3767,8 +3767,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 40,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/capsule_231x87.jpg?t=1777993930",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/library_600x900_2x.jpg?t=1777993930",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/capsule_231x87.jpg?t=1797946494",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/library_600x900_2x.jpg?t=1797946494",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2751000/55866fc7554d41de949ab4dc00e4494b270d7631.jpg"
   },
   {
@@ -4114,7 +4114,7 @@
   {
    "appid": 252950,
    "name": "Rocket League",
-   "playtime_min": 57156,
+   "playtime_min": 57229,
    "ach_done": 88,
    "ach_total": 88,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/11bad46f52b2036e22dce28f036ff02e1979dbaa/capsule_231x87_alt_assets_18.jpg?t=1797529800",
@@ -4997,7 +4997,7 @@
    "playtime_min": 1724,
    "ach_done": 10,
    "ach_total": 27,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg?t=1796927319",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/91a87d25d8f8a566ed05f8ddffb791480f070b8a/capsule_231x87.jpg?t=1796927319",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/40859d624b001c4dacf0ea76551e1ee599cf5a43/library_capsule_2x.jpg?t=1796927319",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1304930/159a7d66ffd179c920eefe07392e6a261e899965.jpg"
   },
@@ -5207,8 +5207,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 145,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1795791045",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/library_600x900_2x.jpg?t=1795791045",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1797945351",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/library_600x900_2x.jpg?t=1797945351",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
   },
   {
@@ -5487,8 +5487,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 36,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/611c940039ef84ed8f18410b3fba99171ea0ce66/capsule_231x87.jpg?t=1796672718",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule_2x.jpg?t=1796672718",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/dd2150c1432ea9c8903ed0f321fe94bc8c5cf832/capsule_231x87_alt_assets_22_spanish.jpg?t=1797940682",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/d2742a981e94a03a96d0d7f858f3bd95aa335ddd/library_capsule_2x.jpg?t=1797940682",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1361210/c4e0990ff034cf6c48fb96649229e6362b866629.jpg"
   },
   {
