@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:17:50+00:00",
+ "generated_at": "2026-12-23T16:05:00+00:00",
  "games": [
   {
    "appid": 251570,
@@ -224,8 +224,8 @@
   {
    "appid": 2780710,
    "name": "Asgard's Fall — Viking Survivors",
-   "playtime_min": 75,
-   "ach_done": 16,
+   "playtime_min": 95,
+   "ach_done": 17,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/31b79ca9eb0330963e685ca9b129c4b6d95adeb7/library_capsule_2x.jpg?t=1792679720",
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 3046,
+   "playtime_min": 3154,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -2387,8 +2387,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 33,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/561770/capsule_231x87.jpg?t=1795370466",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/561770/portrait.png?t=1795370466",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/561770/capsule_231x87.jpg?t=1798036888",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/561770/portrait.png?t=1798036888",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/561770/b119c3d3d6d1d767a74f93f7968bdb866cab6216.jpg"
   },
   {
@@ -3324,8 +3324,8 @@
   {
    "appid": 1809540,
    "name": "Nine Sols",
-   "playtime_min": 26,
-   "ach_done": 0,
+   "playtime_min": 65,
+   "ach_done": 1,
    "ach_total": 35,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg?t=1782464830",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/library_600x900_2x.jpg?t=1782464830",
@@ -3557,8 +3557,8 @@
    "playtime_min": 641,
    "ach_done": 19,
    "ach_total": 116,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/capsule_231x87.jpg?t=1789480764",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900_2x.jpg?t=1789480764",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/4194fefd4b9cb147e4bf3d4b55bbe625fd18e018/capsule_231x87_alt_assets_11.jpg?t=1798001339",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900_2x.jpg?t=1798001339",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1260320/868cd2d22c96076658ff5b572c4dc790c200de7e.jpg"
   },
   {
@@ -3917,8 +3917,8 @@
    "playtime_min": 41,
    "ach_done": 5,
    "ach_total": 99,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088790/d40cdc97a60007b9a0a58b3cbd30eab9191f17a0/capsule_231x87.jpg?t=1796724642",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088790/e8b3cb8983c2694e00d08c3332f0b3064bafebdf/library_capsule_2x.jpg?t=1796724642",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088790/d40cdc97a60007b9a0a58b3cbd30eab9191f17a0/capsule_231x87.jpg?t=1797960624",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088790/e8b3cb8983c2694e00d08c3332f0b3064bafebdf/library_capsule_2x.jpg?t=1797960624",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1088790/7a4fe7587db367de75892a396f2f6937345016c9.jpg"
   },
   {
@@ -4696,7 +4696,7 @@
    "name": "Supermarket Together",
    "playtime_min": 278,
    "ach_done": 0,
-   "ach_total": 55,
+   "ach_total": 58,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/capsule_231x87.jpg?t=1770930541",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/library_600x900_2x.jpg?t=1770930541",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2709570/df024275a7ba53c79008b45c0d74b4a2e6a2069b.jpg"
@@ -4727,8 +4727,8 @@
    "playtime_min": 311,
    "ach_done": 2,
    "ach_total": 26,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9440aa739a2a10af88545750d10923f50ae34b22/capsule_231x87.jpg?t=1797619990",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/49829f12707c94a3f64e38b083ac59e0dd3ff5ed/library_capsule_2x.jpg?t=1797619990",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9440aa739a2a10af88545750d10923f50ae34b22/capsule_231x87.jpg?t=1797961906",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/49829f12707c94a3f64e38b083ac59e0dd3ff5ed/library_capsule_2x.jpg?t=1797961906",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/286160/c292fee0c250382933ab61fcfe6255741120f45f.jpg"
   },
   {
@@ -5124,8 +5124,8 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 191,
-   "ach_done": 9,
+   "playtime_min": 232,
+   "ach_done": 11,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
@@ -5207,8 +5207,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 145,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1797945351",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/library_600x900_2x.jpg?t=1797945351",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/fd2737a827aaa64d219981f90e637dd650620e80/capsule_231x87.jpg?t=1797961329",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/library_600x900_2x.jpg?t=1797961329",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
   },
   {
@@ -5237,8 +5237,8 @@
    "playtime_min": 58,
    "ach_done": 2,
    "ach_total": 58,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139980/203f00a66b7e6b037b8af816336371ab1e4a3e27/capsule_231x87.jpg?t=1797533741",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139980/library_600x900_2x.jpg?t=1797533741",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139980/203f00a66b7e6b037b8af816336371ab1e4a3e27/capsule_231x87.jpg?t=1797958524",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139980/library_600x900_2x.jpg?t=1797958524",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1139980/5eef3460cd2cc088baf4ecf64e8531cf9ac88631.jpg"
   },
   {
@@ -5554,7 +5554,7 @@
   {
    "appid": 1016790,
    "name": "West of Dead",
-   "playtime_min": 882,
+   "playtime_min": 1017,
    "ach_done": 19,
    "ach_total": 24,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/capsule_231x87.jpg?t=1759231379",
@@ -5617,8 +5617,8 @@
    "playtime_min": 150,
    "ach_done": 1,
    "ach_total": 61,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22600/capsule_231x87.jpg?t=1784116110",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22600/library_600x900_2x.jpg?t=1784116110",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22600/capsule_231x87.jpg?t=1798035187",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22600/library_600x900_2x.jpg?t=1798035187",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/22600/f600c6e630d9af3ccb1d7892ecc9bb01a7087695.jpg"
   },
   {
@@ -5747,8 +5747,8 @@
    "playtime_min": 431,
    "ach_done": 24,
    "ach_total": 31,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/334940/capsule_231x87.jpg?t=1763040310",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/334940/library_600x900_2x.jpg?t=1763040310",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/334940/capsule_231x87.jpg?t=1798038162",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/334940/library_600x900_2x.jpg?t=1798038162",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/334940/66f741cc9f86215db615bc7ed0910f6f15a01e53.jpg"
   },
   {
