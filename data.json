@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:05:00+00:00",
+ "generated_at": "2026-12-24T15:59:12+00:00",
  "games": [
   {
    "appid": 251570,
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 3154,
+   "playtime_min": 3183,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -3024,7 +3024,7 @@
   {
    "appid": 287980,
    "name": "Mini Metro",
-   "playtime_min": 1302,
+   "playtime_min": 1307,
    "ach_done": 50,
    "ach_total": 73,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/capsule_231x87.jpg?t=1724386220",
@@ -3097,8 +3097,8 @@
    "playtime_min": 1031,
    "ach_done": 17,
    "ach_total": 17,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/4f4fafa3c6e136a8fbeaaf9eca0892431e0144a6/capsule_231x87.jpg?t=1797883601",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/90d34a5996d0982151419e206ce6525e06599b73/library_capsule_2x.jpg?t=1797883601",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/4f4fafa3c6e136a8fbeaaf9eca0892431e0144a6/capsule_231x87.jpg?t=1798044243",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288270/90d34a5996d0982151419e206ce6525e06599b73/library_capsule_2x.jpg?t=1798044243",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3288270/bcb1ed790b5a871b28e24d3216a1b2c87b522582.jpg"
   },
   {
@@ -3597,8 +3597,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 50,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_231x87.jpg?t=1763530422",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/library_600x900_2x.jpg?t=1763530422",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_231x87.jpg?t=1798069870",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/library_600x900_2x.jpg?t=1798069870",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1113000/295e86f2d5393325f38f33777b357d86e23c751d.jpg"
   },
   {
@@ -3607,8 +3607,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 53,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/capsule_231x87.jpg?t=1783356822",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900_2x.jpg?t=1783356822",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/capsule_231x87.jpg?t=1798062976",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900_2x.jpg?t=1798062976",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1687950/2f868d8c16fc357dc7122d440b9de3916e36e6fa.jpg"
   },
   {
@@ -3617,8 +3617,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 47,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_231x87.jpg?t=1763530465",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/library_600x900_2x.jpg?t=1763530465",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_231x87.jpg?t=1798073559",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/library_600x900_2x.jpg?t=1798073559",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1382330/9b13b0d6d6776fccc99f38289502c127592a9c4e.jpg"
   },
   {
@@ -3754,8 +3754,8 @@
   {
    "appid": 1290000,
    "name": "PowerWash Simulator",
-   "playtime_min": 3112,
-   "ach_done": 33,
+   "playtime_min": 3149,
+   "ach_done": 34,
    "ach_total": 100,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/9d9f1f777477c1b7286f153be8f9e317eeabbfd3/capsule_231x87.jpg?t=1795772985",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/library_600x900_2x.jpg?t=1795772985",
@@ -4017,8 +4017,8 @@
    "playtime_min": 66,
    "ach_done": 8,
    "ach_total": 50,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/fcf913006c05b4afafbfd25388bf4e3fe8bb1f04/capsule_231x87.jpg?t=1795697370",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1795697370",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/fcf913006c05b4afafbfd25388bf4e3fe8bb1f04/capsule_231x87.jpg?t=1798045202",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/e5b5c644ea016beccffb56e76cf61ca78b552a14/library_capsule_2x.jpg?t=1798045202",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3812600/223fc3dfb2c254906f0d311e682cbcaedab4f181.jpg"
   },
   {
@@ -4687,8 +4687,8 @@
    "playtime_min": 285,
    "ach_done": 32,
    "ach_total": 32,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972820/capsule_231x87.jpg?t=1796988947",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972820/library_600x900_2x.jpg?t=1796988947",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972820/capsule_231x87.jpg?t=1798108523",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972820/library_600x900_2x.jpg?t=1798108523",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1972820/14e271a8ff3aae6f51334f38aac96ab176573dba.jpg"
   },
   {
@@ -4727,8 +4727,8 @@
    "playtime_min": 311,
    "ach_done": 2,
    "ach_total": 26,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9440aa739a2a10af88545750d10923f50ae34b22/capsule_231x87.jpg?t=1797961906",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/49829f12707c94a3f64e38b083ac59e0dd3ff5ed/library_capsule_2x.jpg?t=1797961906",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9440aa739a2a10af88545750d10923f50ae34b22/capsule_231x87.jpg?t=1798089698",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/49829f12707c94a3f64e38b083ac59e0dd3ff5ed/library_capsule_2x.jpg?t=1798089698",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/286160/c292fee0c250382933ab61fcfe6255741120f45f.jpg"
   },
   {
@@ -5124,8 +5124,8 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 232,
-   "ach_done": 11,
+   "playtime_min": 276,
+   "ach_done": 14,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
