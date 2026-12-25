@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:59:12+00:00",
+ "generated_at": "2026-12-25T16:03:31+00:00",
  "games": [
   {
    "appid": 251570,
@@ -224,7 +224,7 @@
   {
    "appid": 2780710,
    "name": "Asgard's Fall — Viking Survivors",
-   "playtime_min": 95,
+   "playtime_min": 106,
    "ach_done": 17,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
@@ -2797,8 +2797,8 @@
    "playtime_min": 541,
    "ach_done": 5,
    "ach_total": 49,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/642aef5f7b0db415751d85368dc907949f4a48f7/capsule_231x87_alt_assets_11.jpg?t=1796983207",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule_2x.jpg?t=1796983207",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/642aef5f7b0db415751d85368dc907949f4a48f7/capsule_231x87_alt_assets_11.jpg?t=1798186226",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2bf766df9695514abfb4b7dc458f8fed7b517290/library_capsule_2x.jpg?t=1798186226",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2767030/839b4712925b95702ca56e0c4d399adf54f4d617.jpg"
   },
   {
@@ -3754,8 +3754,8 @@
   {
    "appid": 1290000,
    "name": "PowerWash Simulator",
-   "playtime_min": 3149,
-   "ach_done": 34,
+   "playtime_min": 3331,
+   "ach_done": 40,
    "ach_total": 100,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/9d9f1f777477c1b7286f153be8f9e317eeabbfd3/capsule_231x87.jpg?t=1795772985",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/library_600x900_2x.jpg?t=1795772985",
@@ -5014,8 +5014,8 @@
   {
    "appid": 1071130,
    "name": "The Procession to Calvary",
-   "playtime_min": 170,
-   "ach_done": 16,
+   "playtime_min": 192,
+   "ach_done": 20,
    "ach_total": 21,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/5da6a5796ea02f1cd251284fd5caf4efc9481229/capsule_231x87.jpg?t=1790981955",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/library_600x900_2x.jpg?t=1790981955",
@@ -5124,8 +5124,8 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 276,
-   "ach_done": 14,
+   "playtime_min": 351,
+   "ach_done": 21,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
@@ -5554,8 +5554,8 @@
   {
    "appid": 1016790,
    "name": "West of Dead",
-   "playtime_min": 1017,
-   "ach_done": 19,
+   "playtime_min": 1047,
+   "ach_done": 20,
    "ach_total": 24,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/capsule_231x87.jpg?t=1759231379",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/library_600x900_2x.jpg?t=1759231379",
