@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:03:31+00:00",
+ "generated_at": "2026-12-26T15:24:01+00:00",
  "games": [
   {
    "appid": 251570,
@@ -224,8 +224,8 @@
   {
    "appid": 2780710,
    "name": "Asgard's Fall — Viking Survivors",
-   "playtime_min": 106,
-   "ach_done": 17,
+   "playtime_min": 138,
+   "ach_done": 19,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/31b79ca9eb0330963e685ca9b129c4b6d95adeb7/library_capsule_2x.jpg?t=1792679720",
@@ -1507,7 +1507,7 @@
    "playtime_min": 245,
    "ach_done": 7,
    "ach_total": 43,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/e72708b485dbd2f60a9ecdb74c8f79648dc11dc0/capsule_231x87_alt_assets_22.jpg?t=1797029606",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/45a7f618deb1486f4819e27d4b0d007fdcb5f4f3/capsule_231x87.jpg?t=1797029606",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/library_600x900_2x.jpg?t=1797029606",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1435790/6c294463e2be859160824246e2123a08afce83c4.jpg"
   },
@@ -2264,7 +2264,7 @@
   {
    "appid": 2799860,
    "name": "INAZUMA ELEVEN: Victory Road",
-   "playtime_min": 3183,
+   "playtime_min": 3191,
    "ach_done": 25,
    "ach_total": 52,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799860/d4e1d167cbe7f5625cc16445fd73c0d4b7c14046/capsule_231x87_spanish.jpg?t=1764296831",
@@ -3104,7 +3104,7 @@
   {
    "appid": 1446780,
    "name": "MONSTER HUNTER RISE",
-   "playtime_min": 23523,
+   "playtime_min": 23526,
    "ach_done": 84,
    "ach_total": 100,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
@@ -3247,8 +3247,8 @@
    "playtime_min": 15,
    "ach_done": 11,
    "ach_total": 11,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/capsule_231x87.jpg?t=1782216038",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/library_600x900_2x.jpg?t=1782216038",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/capsule_231x87.jpg?t=1798291562",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/library_600x900_2x.jpg?t=1798291562",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2131350/ffd1acde0c0efe6ba41b788b8a8a4dc09e5fa7b8.jpg"
   },
   {
@@ -3324,7 +3324,7 @@
   {
    "appid": 1809540,
    "name": "Nine Sols",
-   "playtime_min": 65,
+   "playtime_min": 107,
    "ach_done": 1,
    "ach_total": 35,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg?t=1782464830",
@@ -5124,8 +5124,8 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 351,
-   "ach_done": 21,
+   "playtime_min": 383,
+   "ach_done": 27,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
@@ -5554,8 +5554,8 @@
   {
    "appid": 1016790,
    "name": "West of Dead",
-   "playtime_min": 1047,
-   "ach_done": 20,
+   "playtime_min": 1090,
+   "ach_done": 21,
    "ach_total": 24,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/capsule_231x87.jpg?t=1759231379",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016790/library_600x900_2x.jpg?t=1759231379",
