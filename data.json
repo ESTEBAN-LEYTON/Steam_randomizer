@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:24:01+00:00",
+ "generated_at": "2026-12-27T15:46:19+00:00",
  "games": [
   {
    "appid": 251570,
@@ -224,7 +224,7 @@
   {
    "appid": 2780710,
    "name": "Asgard's Fall — Viking Survivors",
-   "playtime_min": 138,
+   "playtime_min": 139,
    "ach_done": 19,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
@@ -944,8 +944,8 @@
   {
    "appid": 606280,
    "name": "Darksiders III",
-   "playtime_min": 0,
-   "ach_done": 0,
+   "playtime_min": 67,
+   "ach_done": 3,
    "ach_total": 64,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/capsule_231x87.jpg?t=1754079090",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/library_600x900_2x.jpg?t=1754079090",
@@ -1334,7 +1334,7 @@
   {
    "appid": 2400510,
    "name": "Dungeons & Degenerate Gamblers",
-   "playtime_min": 0,
+   "playtime_min": 2,
    "ach_done": 0,
    "ach_total": 39,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/capsule_231x87.jpg?t=1793807090",
@@ -1914,8 +1914,8 @@
   {
    "appid": 858710,
    "name": "Gravity Circuit",
-   "playtime_min": 0,
-   "ach_done": 0,
+   "playtime_min": 47,
+   "ach_done": 1,
    "ach_total": 53,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/capsule_231x87.jpg?t=1780932500",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/library_600x900_2x.jpg?t=1780932500",
@@ -2084,7 +2084,7 @@
   {
    "appid": 990080,
    "name": "Hogwarts Legacy",
-   "playtime_min": 152,
+   "playtime_min": 177,
    "ach_done": 2,
    "ach_total": 45,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
@@ -3247,8 +3247,8 @@
    "playtime_min": 15,
    "ach_done": 11,
    "ach_total": 11,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/capsule_231x87.jpg?t=1798291562",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/library_600x900_2x.jpg?t=1798291562",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/capsule_231x87.jpg?t=1798319146",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/library_600x900_2x.jpg?t=1798319146",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2131350/ffd1acde0c0efe6ba41b788b8a8a4dc09e5fa7b8.jpg"
   },
   {
@@ -3324,8 +3324,8 @@
   {
    "appid": 1809540,
    "name": "Nine Sols",
-   "playtime_min": 107,
-   "ach_done": 1,
+   "playtime_min": 157,
+   "ach_done": 2,
    "ach_total": 35,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/capsule_231x87.jpg?t=1782464830",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/library_600x900_2x.jpg?t=1782464830",
@@ -5117,15 +5117,15 @@
    "playtime_min": 59,
    "ach_done": 1,
    "ach_total": 59,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/2d8bb6908a236a5b129a2445dcc1cab37d0f7a47/capsule_231x87.jpg?t=1796731052",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/library_600x900_2x.jpg?t=1796731052",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/2d8bb6908a236a5b129a2445dcc1cab37d0f7a47/capsule_231x87.jpg?t=1798368596",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/library_600x900_2x.jpg?t=1798368596",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/282070/38ad6fd10e2b89ab24e8013584ece7961bebe086.jpg"
   },
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 383,
-   "ach_done": 27,
+   "playtime_min": 399,
+   "ach_done": 28,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
