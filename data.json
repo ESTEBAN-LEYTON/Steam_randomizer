@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:46:19+00:00",
+ "generated_at": "2026-12-28T19:32:25+00:00",
  "games": [
   {
    "appid": 251570,
@@ -4114,10 +4114,10 @@
   {
    "appid": 252950,
    "name": "Rocket League",
-   "playtime_min": 57229,
+   "playtime_min": 57362,
    "ach_done": 88,
    "ach_total": 88,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/11bad46f52b2036e22dce28f036ff02e1979dbaa/capsule_231x87_alt_assets_18.jpg?t=1797529800",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/cb96e5338e74348cfc4640bc56f7bce313fcf7c3/capsule_231x87.jpg?t=1797529800",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3793bfd47f98dfe1c0b79c596c4d697086bf905e/library_capsule_2x.jpg?t=1797529800",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/252950/9ad6dd3d173523354385955b5fb2af87639c4163.jpg"
   },
@@ -5577,7 +5577,7 @@
    "playtime_min": 934,
    "ach_done": 31,
    "ach_total": 31,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/2f3a80ad663caf93cc4a6116c7edc1e8346e687b/capsule_231x87_alt_assets_2.jpg?t=1797530859",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/35179c5e33336a0aa54790f21d6350b67e918688/capsule_231x87.jpg?t=1797530859",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619150/33c17866472c403ccbde636fdf8d60d7c1c6745b/library_600x900_2x.jpg?t=1797530859",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/619150/f2019d200f83652bd900d0227a12cf3bf486e4e7.jpg"
   },
