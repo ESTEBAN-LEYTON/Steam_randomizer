@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:32:25+00:00",
+ "generated_at": "2026-12-29T16:51:27+00:00",
  "games": [
   {
    "appid": 251570,
@@ -1877,8 +1877,8 @@
    "playtime_min": 1701,
    "ach_done": 10,
    "ach_total": 46,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571740/c297e0a1b7cc4b73ff2c3ab28d569465faa09ac9/capsule_231x87.jpg?t=1794616579",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571740/cc81d25f23128c71c315b5f066739aa53bf1619d/library_capsule_2x.jpg?t=1794616579",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571740/c297e0a1b7cc4b73ff2c3ab28d569465faa09ac9/capsule_231x87.jpg?t=1798539953",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/571740/cc81d25f23128c71c315b5f066739aa53bf1619d/library_capsule_2x.jpg?t=1798539953",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/571740/70b58cf94333587a69cf93c7e4a4241500928251.jpg"
   },
   {
