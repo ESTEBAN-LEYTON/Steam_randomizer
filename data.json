@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:58:41+00:00",
+ "generated_at": "2026-12-31T16:51:18+00:00",
  "games": [
   {
    "appid": 251570,
@@ -777,7 +777,7 @@
    "playtime_min": 591,
    "ach_done": 45,
    "ach_total": 302,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/e74f24d93d2fc98cdc111d3dec17c0579cf8d3b9/capsule_231x87_alt_assets_16.jpg?t=1797597410",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/cdc137e524f4a93ee8a3026baccee47f0a8909e6/capsule_231x87.jpg?t=1797597410",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/e875a24db15cd4d7d989eb22fff3378e88b284ee/library_capsule_2x.jpg?t=1797597410",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/641320/85e75f4415fdd402cf01ce20672cac5256bed5d7.jpg"
   },
@@ -1914,8 +1914,8 @@
   {
    "appid": 858710,
    "name": "Gravity Circuit",
-   "playtime_min": 67,
-   "ach_done": 4,
+   "playtime_min": 87,
+   "ach_done": 7,
    "ach_total": 53,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/capsule_231x87.jpg?t=1780932500",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/library_600x900_2x.jpg?t=1780932500",
@@ -3427,8 +3427,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 36,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375890/fc13f689d581e25c304de09b71aeb9ffed6f5d15/capsule_231x87.jpg?t=1794863741",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375890/e7e3d6f1f5bf76234c9797349d68cfbda29b5bfa/library_capsule_2x.jpg?t=1794863741",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375890/fc13f689d581e25c304de09b71aeb9ffed6f5d15/capsule_231x87.jpg?t=1798682168",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375890/e7e3d6f1f5bf76234c9797349d68cfbda29b5bfa/library_capsule_2x.jpg?t=1798682168",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3375890/fb41da946fe0efdaacf0878bca0f4730263721d9.jpg"
   },
   {
@@ -4347,8 +4347,8 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 40,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/40a79d3fb82e3b704bb4e720ad4e17dfd374a98e/capsule_231x87.jpg?t=1797594712",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/e23ce9f3651c97f43ff257d3257e9e5306f5ce95/library_capsule_2x.jpg?t=1797594712",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/40a79d3fb82e3b704bb4e720ad4e17dfd374a98e/capsule_231x87.jpg?t=1798706688",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308600/e23ce9f3651c97f43ff257d3257e9e5306f5ce95/library_capsule_2x.jpg?t=1798706688",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/308600/e0ba85c5d76697b6c1f8999f4ee5691eda138185.jpg"
   },
   {
@@ -5124,8 +5124,8 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 445,
-   "ach_done": 31,
+   "playtime_min": 490,
+   "ach_done": 32,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/library_600x900_2x.jpg?t=1788537523",
