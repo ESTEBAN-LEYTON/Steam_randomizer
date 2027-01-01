@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:51:18+00:00",
+ "generated_at": "2027-01-01T16:58:56+00:00",
  "games": [
   {
    "appid": 251570,
@@ -1207,7 +1207,7 @@
    "playtime_min": 228,
    "ach_done": 0,
    "ach_total": 0,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/98a31b126466d2c359a46a2f72b1244bf8060409/capsule_231x87_alt_assets_48.jpg?t=1797535746",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/29836375ea0f65ee0495d97a26c997f8cef7cab7/capsule_231x87.jpg?t=1797535746",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8ffd99537044cdc90b7d73b9266633360eea005a/library_capsule_2x.jpg?t=1797535746",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/322330/a80aa6cff8eebc1cbc18c367d9ab063e1553b0ee.jpg"
   },
@@ -3567,7 +3567,7 @@
    "playtime_min": 302,
    "ach_done": 19,
    "ach_total": 1342,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/9b17e777e86da773987d7fcfa7540e293915a7db/capsule_231x87_alt_assets_2.jpg?t=1797602975",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/93da274741e6e69dc57ede857ab8979167d015ce/capsule_231x87.jpg?t=1797602975",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/e7aba53917eb9c188f83f1df103bc96f657a4b53/library_capsule_2x.jpg?t=1797602975",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/218620/8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494.jpg"
   },
@@ -4337,7 +4337,7 @@
    "playtime_min": 0,
    "ach_done": 0,
    "ach_total": 52,
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/c0e56db7a2e1e40f8b1176846790546e6083ce90/capsule_231x87_alt_assets_1.jpg?t=1797595070",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/c0e56db7a2e1e40f8b1176846790546e6083ce90/capsule_231x87_alt_assets_2.jpg?t=1797595070",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/0c913816639a82ca7414677b21f421a4e3685c1d/library_capsule_2x.jpg?t=1797595070",
    "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1492070/7668a16db453a041b53e3ce69dab75ec4bc47ce3.jpg"
   },
@@ -5124,7 +5124,7 @@
   {
    "appid": 2088570,
    "name": "Tiny Rogues",
-   "playtime_min": 490,
+   "playtime_min": 491,
    "ach_done": 32,
    "ach_total": 86,
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088570/capsule_231x87.jpg?t=1788537523",
